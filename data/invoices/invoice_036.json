@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2489",
+  "invoice_date": "2025-11-08",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33HTBJC6895Q1ZG",
+  "buyer_name": "Chennai Garments Co",
+  "buyer_gstin": "33PEVYG1974W1ZZ",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 34,
+      "unit_price": 4200.0,
+      "amount": 142800
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 13,
+      "unit_price": 180.0,
+      "amount": 2340
+    }
+  ],
+  "subtotal": 145140.0,
+  "cgst": 12910.5,
+  "sgst": 12910.5,
+  "igst": 0.0,
+  "total": 170961.0
+}

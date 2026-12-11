@@ -1,0 +1,21 @@
+{
+  "invoice_number": "7089",
+  "invoice_date": "2026-07-27",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37JLUXX4971H1Z4",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36YWXDL0986O1ZL",
+  "line_items": [
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 31,
+      "unit_price": 1890.0,
+      "amount": 58590
+    }
+  ],
+  "subtotal": 58590.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 2929.5,
+  "total": 61519.5
+}

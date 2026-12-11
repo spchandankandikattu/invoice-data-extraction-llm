@@ -1,0 +1,33 @@
+{
+  "invoice_number": "INV/2026-27/0356",
+  "invoice_date": "2026-02-07",
+  "seller_name": "Deccan Office Supplies",
+  "seller_gstin": "36DDHKH2058T1ZE",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36QFSLO6432H1ZC",
+  "line_items": [
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 35,
+      "unit_price": 260.0,
+      "amount": 9100
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 10,
+      "unit_price": 65.0,
+      "amount": 650
+    },
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 29,
+      "unit_price": 1650.0,
+      "amount": 47850
+    }
+  ],
+  "subtotal": 57600.0,
+  "cgst": 4911.0,
+  "sgst": 4911.0,
+  "igst": 0.0,
+  "total": 67422.0
+}

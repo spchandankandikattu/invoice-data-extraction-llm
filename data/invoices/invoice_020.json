@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV/2026-27/0088",
+  "invoice_date": "2026-07-13",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37NLTCH9127A1Z0",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36NZHIV2550N1ZJ",
+  "line_items": [
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 9,
+      "unit_price": 180.0,
+      "amount": 1620
+    },
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 17,
+      "unit_price": 1650.0,
+      "amount": 28050
+    }
+  ],
+  "subtotal": 29670.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 5130.0,
+  "total": 34800.0
+}

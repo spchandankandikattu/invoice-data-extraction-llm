@@ -1,0 +1,33 @@
+{
+  "invoice_number": "INV/2025-26/0320",
+  "invoice_date": "2025-10-22",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37KXYBC7236U1ZW",
+  "buyer_name": "Chennai Garments Co",
+  "buyer_gstin": "33HCJMW3196M1ZJ",
+  "line_items": [
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 33,
+      "unit_price": 65.0,
+      "amount": 2145
+    },
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 29,
+      "unit_price": 260.0,
+      "amount": 7540
+    },
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 18,
+      "unit_price": 4200.0,
+      "amount": 75600
+    }
+  ],
+  "subtotal": 85285.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 14898.9,
+  "total": 100183.9
+}

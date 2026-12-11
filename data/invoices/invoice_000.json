@@ -1,0 +1,21 @@
+{
+  "invoice_number": "GT-174/05",
+  "invoice_date": "2026-05-10",
+  "seller_name": "Deccan Office Supplies",
+  "seller_gstin": "36BNALB0481H1Z3",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37PKZBW2113V1ZB",
+  "line_items": [
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 38,
+      "unit_price": 1890.0,
+      "amount": 71820
+    }
+  ],
+  "subtotal": 71820.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 3591.0,
+  "total": 75411.0
+}

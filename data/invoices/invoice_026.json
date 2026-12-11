@@ -1,0 +1,27 @@
+{
+  "invoice_number": "1613",
+  "invoice_date": "2026-03-25",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37PQFAI6132Z1ZV",
+  "buyer_name": "Chennai Garments Co",
+  "buyer_gstin": "33OBCKO6016N1ZI",
+  "line_items": [
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 17,
+      "unit_price": 180.0,
+      "amount": 3060
+    },
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 3,
+      "unit_price": 42.0,
+      "amount": 126
+    }
+  ],
+  "subtotal": 3186.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 168.12,
+  "total": 3354.12
+}

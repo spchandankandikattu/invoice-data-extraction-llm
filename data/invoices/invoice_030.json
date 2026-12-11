@@ -1,0 +1,39 @@
+{
+  "invoice_number": "5557",
+  "invoice_date": "2026-05-19",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37NRXGN8733L1Z9",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37JTLET0826S1ZK",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 4,
+      "unit_price": 310.0,
+      "amount": 1240
+    },
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 24,
+      "unit_price": 1650.0,
+      "amount": 39600
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 29,
+      "unit_price": 180.0,
+      "amount": 5220
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 36,
+      "unit_price": 65.0,
+      "amount": 2340
+    }
+  ],
+  "subtotal": 48400.0,
+  "cgst": 3979.5,
+  "sgst": 3979.5,
+  "igst": 0.0,
+  "total": 56359.0
+}

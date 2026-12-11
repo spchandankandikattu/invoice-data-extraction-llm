@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV/2025-26/0513",
+  "invoice_date": "2025-11-14",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27XLOTK2787W1ZE",
+  "buyer_name": "Nashik Distributors",
+  "buyer_gstin": "27RQLIQ0477U1ZA",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 1,
+      "unit_price": 1650.0,
+      "amount": 1650
+    },
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 16,
+      "unit_price": 4200.0,
+      "amount": 67200
+    }
+  ],
+  "subtotal": 68850.0,
+  "cgst": 6196.5,
+  "sgst": 6196.5,
+  "igst": 0.0,
+  "total": 81243.0
+}

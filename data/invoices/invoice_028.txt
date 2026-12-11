@@ -1,0 +1,15 @@
+GODAVARI TRADERS
+GSTIN: 37DGSXB5708D1ZO
+TAX INVOICE
+Invoice No: INV/2025-26/0636        Date: 14/11/2025
+Bill To:  Nashik Distributors
+GSTIN: 27POQHK5464O1ZB
+Description                           Qty      Rate  GST%        Amount
+LED tube light 20W                     34    310.00    12     10,540.00
+Corrugated box 18x12x12                11     42.00    12        462.00
+Cotton fabric (per metre)              25    180.00     5      4,500.00
+Packing tape 2 inch                    23     65.00    18      1,495.00
+Taxable Value:  16,997.00
+IGST:  1,814.34
+Grand Total: Rs. 18,811.34
+Thank you for your business

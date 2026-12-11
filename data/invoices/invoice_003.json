@@ -1,0 +1,33 @@
+{
+  "invoice_number": "GT-984/08",
+  "invoice_date": "2025-08-19",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33CDRAV1215T1ZK",
+  "buyer_name": "Vizag Fabrics",
+  "buyer_gstin": "37YRNQR0878Z1ZZ",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 25,
+      "unit_price": 4200.0,
+      "amount": 105000
+    },
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 15,
+      "unit_price": 1890.0,
+      "amount": 28350
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 10,
+      "unit_price": 65.0,
+      "amount": 650
+    }
+  ],
+  "subtotal": 134000.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 20434.5,
+  "total": 154434.5
+}

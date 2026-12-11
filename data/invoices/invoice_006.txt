@@ -1,0 +1,10 @@
+From: Deccan Office Supplies (GSTIN 36CCMIM9609L1Z5)
+To: Nashik Distributors | GSTIN 27VDKSF8460X1ZP
+Bill # 5577 dated 30 Apr 2025
+------------------------------------------------------------
+1. Basmati rice 25kg bag - 23 x 1890.00 = 43,470.00  (GST 5%)
+2. Packing tape 2 inch - 24 x 65.00 = 1,560.00  (GST 18%)
+------------------------------------------------------------
+Sub Total ........ 45,030.00
+Integrated GST ... 2,454.30
+AMOUNT PAYABLE ... INR 47,484.30

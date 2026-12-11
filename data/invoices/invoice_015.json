@@ -1,0 +1,27 @@
+{
+  "invoice_number": "2219",
+  "invoice_date": "2026-07-30",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33VBXHB6153U1ZJ",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36QDMMZ0247J1ZT",
+  "line_items": [
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 30,
+      "unit_price": 42.0,
+      "amount": 1260
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 32,
+      "unit_price": 38.0,
+      "amount": 1216
+    }
+  ],
+  "subtotal": 2476.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 297.12,
+  "total": 2773.12
+}

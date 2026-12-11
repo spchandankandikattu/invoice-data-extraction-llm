@@ -1,0 +1,27 @@
+{
+  "invoice_number": "GT-449/04",
+  "invoice_date": "2025-04-17",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37ELXFO1177G1Z5",
+  "buyer_name": "Nashik Distributors",
+  "buyer_gstin": "27VXTTE1661J1ZC",
+  "line_items": [
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 34,
+      "unit_price": 65.0,
+      "amount": 2210
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 19,
+      "unit_price": 180.0,
+      "amount": 3420
+    }
+  ],
+  "subtotal": 5630.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 568.8,
+  "total": 6198.8
+}

@@ -1,0 +1,18 @@
+GODAVARI TRADERS
+GSTIN: 37OEMYC8448M1ZW
+TAX INVOICE
+
+Invoice No: INV/2026-27/0823        Date: 22/03/2026
+
+Bill To: Vizag Fabrics
+GSTIN: 37IFFFW7199E1Z0
+
+Description                           Qty      Rate  GST%        Amount
+Cotton fabric (per metre)              33    180.00     5      5,940.00
+
+Taxable Value: 5,940.00
+CGST: 148.50
+SGST: 148.50
+Grand Total: Rs. 6,237.00
+
+Thank you for your business

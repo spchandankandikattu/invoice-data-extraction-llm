@@ -1,0 +1,21 @@
+{
+  "invoice_number": "2510",
+  "invoice_date": "2026-04-01",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27LSJNH9192D1Z5",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37GBUHD4982E1ZY",
+  "line_items": [
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 36,
+      "unit_price": 1890.0,
+      "amount": 68040
+    }
+  ],
+  "subtotal": 68040.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 3402.0,
+  "total": 71442.0
+}

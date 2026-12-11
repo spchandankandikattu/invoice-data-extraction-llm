@@ -1,0 +1,39 @@
+{
+  "invoice_number": "INV/2026-27/0156",
+  "invoice_date": "2026-09-27",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33SOINO7152I1Z2",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37UNOTX4655W1ZH",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 12,
+      "unit_price": 310.0,
+      "amount": 3720
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 10,
+      "unit_price": 180.0,
+      "amount": 1800
+    },
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 31,
+      "unit_price": 4200.0,
+      "amount": 130200
+    },
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 40,
+      "unit_price": 260.0,
+      "amount": 10400
+    }
+  ],
+  "subtotal": 146120.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 25220.4,
+  "total": 171340.4
+}

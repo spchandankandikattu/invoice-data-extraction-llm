@@ -1,0 +1,21 @@
+{
+  "invoice_number": "INV/2025-26/0660",
+  "invoice_date": "2025-06-24",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33ARZWF1425O1ZB",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36XJTSD7254V1ZG",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 1,
+      "unit_price": 4200.0,
+      "amount": 4200
+    }
+  ],
+  "subtotal": 4200.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 756.0,
+  "total": 4956.0
+}

@@ -1,0 +1,33 @@
+{
+  "invoice_number": "1192",
+  "invoice_date": "2025-10-18",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27JLHBC8292I1ZR",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36NEJYW8699R1ZD",
+  "line_items": [
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 25,
+      "unit_price": 1890.0,
+      "amount": 47250
+    },
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 38,
+      "unit_price": 260.0,
+      "amount": 9880
+    },
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 5,
+      "unit_price": 42.0,
+      "amount": 210
+    }
+  ],
+  "subtotal": 57340.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 3573.3,
+  "total": 60913.3
+}

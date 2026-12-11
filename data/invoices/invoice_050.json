@@ -1,0 +1,21 @@
+{
+  "invoice_number": "GT-360/07",
+  "invoice_date": "2026-07-21",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37ONJBK5283Q1ZC",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36EFESJ5451B1ZV",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 30,
+      "unit_price": 4200.0,
+      "amount": 126000
+    }
+  ],
+  "subtotal": 126000.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 22680.0,
+  "total": 148680.0
+}

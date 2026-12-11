@@ -1,0 +1,6 @@
+google-genai
+pydantic>=2
+pypdf
+pandas>=2.0
+tabulate
+pytest

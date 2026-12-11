@@ -1,0 +1,13 @@
+From: Sri Lakshmi Textiles (GSTIN 37GEXTU2189E1ZH)
+To: Eluru Hardware Mart | GSTIN 37ZUOUM5543Z1ZE
+Bill # 8021 dated 11 Feb 2026
+------------------------------------------------------------
+1. Office chair - mesh back - 19 x 4200.00 = 79,800.00  (GST 18%)
+2. Corrugated box 18x12x12 - 1 x 42.00 = 42.00  (GST 12%)
+3. Polyester thread spool - 21 x 38.00 = 798.00  (GST 12%)
+4. Packing tape 2 inch - 17 x 65.00 = 1,105.00  (GST 18%)
+------------------------------------------------------------
+Sub Total ........ 81,745.00
+Central GST ...... 7,331.85
+State GST ........ 7,331.85
+AMOUNT PAYABLE ... INR 96,408.70

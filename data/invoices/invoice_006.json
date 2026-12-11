@@ -1,0 +1,27 @@
+{
+  "invoice_number": "5577",
+  "invoice_date": "2025-04-30",
+  "seller_name": "Deccan Office Supplies",
+  "seller_gstin": "36CCMIM9609L1Z5",
+  "buyer_name": "Nashik Distributors",
+  "buyer_gstin": "27VDKSF8460X1ZP",
+  "line_items": [
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 23,
+      "unit_price": 1890.0,
+      "amount": 43470
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 24,
+      "unit_price": 65.0,
+      "amount": 1560
+    }
+  ],
+  "subtotal": 45030.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 2454.3,
+  "total": 47484.3
+}

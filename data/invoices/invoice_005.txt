@@ -1,0 +1,19 @@
+KRISHNA AGRO FOODS
+GSTIN: 37XTHQC8593H1ZY
+TAX INVOICE
+
+Invoice No: INV/2026-27/0849        Date: 04/08/2026
+
+Bill To: Vizag Fabrics
+GSTIN: 37ONQPU7124Z1ZE
+
+Description                           Qty      Rate  GST%        Amount
+Polyester thread spool                 10     38.00    12        380.00
+Basmati rice 25kg bag                  35   1890.00     5     66,150.00
+
+Taxable Value: 66,530.00
+CGST: 1,676.55
+SGST: 1,676.55
+Grand Total: Rs. 69,883.10
+
+Thank you for your business

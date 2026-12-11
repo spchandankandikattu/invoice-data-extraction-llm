@@ -1,0 +1,21 @@
+{
+  "invoice_number": "INV/2026-27/0100",
+  "invoice_date": "2026-04-17",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37RLIPL2762S1ZJ",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37NWSHZ1471P1ZQ",
+  "line_items": [
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 32,
+      "unit_price": 42.0,
+      "amount": 1344
+    }
+  ],
+  "subtotal": 1344.0,
+  "cgst": 80.64,
+  "sgst": 80.64,
+  "igst": 0.0,
+  "total": 1505.28
+}

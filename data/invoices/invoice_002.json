@@ -1,0 +1,33 @@
+{
+  "invoice_number": "GT-448/11",
+  "invoice_date": "2026-11-08",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37SBTIP6478L1Z1",
+  "buyer_name": "Chennai Garments Co",
+  "buyer_gstin": "33YJPMF2739P1Z5",
+  "line_items": [
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 6,
+      "unit_price": 65.0,
+      "amount": 390
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 18,
+      "unit_price": 38.0,
+      "amount": 684
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 31,
+      "unit_price": 180.0,
+      "amount": 5580
+    }
+  ],
+  "subtotal": 6654.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 431.28,
+  "total": 7085.28
+}

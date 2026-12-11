@@ -1,0 +1,12 @@
+From: Deccan Office Supplies (GSTIN 36GAJIZ3082F1Z0)
+To: Hyderabad Hotels Pvt Ltd | GSTIN 36ICHRG7081S1Z2
+Bill # 2384 dated 15 Sep 2025
+------------------------------------------------------------
+1. Corrugated box 18x12x12 - 30 x 42.00 = 1,260.00  (GST 12%)
+2. Copper wire 1.5 sq mm (90m) - 12 x 1650.00 = 19,800.00  (GST 18%)
+3. Cotton fabric (per metre) - 11 x 180.00 = 1,980.00  (GST 5%)
+------------------------------------------------------------
+Sub TOTAL ........ 23,040.00
+Central GST ...... 1,907.10
+State GST ........ 1,907.10
+AMOUNT PAYABLE ... INR 26,854.20

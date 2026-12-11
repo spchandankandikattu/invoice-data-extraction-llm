@@ -1,0 +1,39 @@
+{
+  "invoice_number": "INV/2025-26/0175",
+  "invoice_date": "2025-09-10",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37AUSCT1918A1ZG",
+  "buyer_name": "Nashik Distributors",
+  "buyer_gstin": "27FNTIO8078V1ZX",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 10,
+      "unit_price": 310.0,
+      "amount": 3100
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 36,
+      "unit_price": 65.0,
+      "amount": 2340
+    },
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 36,
+      "unit_price": 1890.0,
+      "amount": 68040
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 9,
+      "unit_price": 38.0,
+      "amount": 342
+    }
+  ],
+  "subtotal": 73822.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 4236.24,
+  "total": 78058.24
+}

@@ -1,0 +1,14 @@
+GODAVARI TRADERS
+GSTIN:  37LEGHX1022Q1ZE
+TAX INVOICE
+lnvoice No: 2985        Date:  04/10/2026
+Bill To: Nashik Distributors
+GSTIN: 27QCMAA8243J1ZE
+Description                           Qty      Rate  GST%        Amount
+Copper wire 1.5 sq mm (90m)            17   1650.00    18     28,050.00
+Polyester thread spool                 17     38.00    12        646.00
+LED tube light 20W                     13    310.00    12      4,030.00
+Taxable Value: 32,726.00
+IGST:  5,610.12
+Grand TOTAL: Rs. 38,336.12
+Thank you for your business

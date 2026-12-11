@@ -1,0 +1,39 @@
+{
+  "invoice_number": "6819",
+  "invoice_date": "2026-01-22",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33IIHPQ7078R1Z3",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36KCBVM7055M1Z9",
+  "line_items": [
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 23,
+      "unit_price": 1890.0,
+      "amount": 43470
+    },
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 14,
+      "unit_price": 1650.0,
+      "amount": 23100
+    },
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 32,
+      "unit_price": 4200.0,
+      "amount": 134400
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 8,
+      "unit_price": 65.0,
+      "amount": 520
+    }
+  ],
+  "subtotal": 201490.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 30617.1,
+  "total": 232107.1
+}

@@ -1,0 +1,12 @@
+From: Krishna Agro Foods (GSTIN 37QAPRY3954E1Z2)
+To: Twin City Retail LLP | GSTIN 36FKDCR3759J1ZR
+Bill # GT-579/09 dated 12 Sep 2025
+------------------------------------------------------------
+1. Copper wire 1.5 sq mm (90m) - 27 x 1650.00 = 44,550.00  (GST 18%)
+2. Packing tape 2 inch - 5 x 65.00 = 325.00  (GST 18%)
+3. LED tube light 20W - 12 x 310.00 = 3,720.00  (GST 12%)
+4. Corrugated box 18x12x12 - 24 x 42.00 = 1,008.00  (GST 12%)
+------------------------------------------------------------
+Sub Total ........ 49,603.00
+Integrated GST ... 8,644.86
+AMOUNT PAYABLE ... INR 58,247.86

@@ -1,0 +1,27 @@
+{
+  "invoice_number": "GT-630/04",
+  "invoice_date": "2025-04-21",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27XCGFS9138O1ZY",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36FMAUJ3749F1ZP",
+  "line_items": [
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 25,
+      "unit_price": 1890.0,
+      "amount": 47250
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 32,
+      "unit_price": 180.0,
+      "amount": 5760
+    }
+  ],
+  "subtotal": 53010.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 2650.5,
+  "total": 55660.5
+}

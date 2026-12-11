@@ -1,0 +1,39 @@
+{
+  "invoice_number": "INV/2026-27/0951",
+  "invoice_date": "2026-05-16",
+  "seller_name": "Deccan Office Supplies",
+  "seller_gstin": "36EZQYD5660S1ZK",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36NWLOI4622K1ZT",
+  "line_items": [
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 17,
+      "unit_price": 180.0,
+      "amount": 3060
+    },
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 28,
+      "unit_price": 1890.0,
+      "amount": 52920
+    },
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 35,
+      "unit_price": 260.0,
+      "amount": 9100
+    },
+    {
+      "description": "LED tube light 20W",
+      "quantity": 33,
+      "unit_price": 310.0,
+      "amount": 10230
+    }
+  ],
+  "subtotal": 75310.0,
+  "cgst": 2559.3,
+  "sgst": 2559.3,
+  "igst": 0.0,
+  "total": 80428.6
+}

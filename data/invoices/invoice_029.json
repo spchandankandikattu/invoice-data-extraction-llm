@@ -1,0 +1,27 @@
+{
+  "invoice_number": "GT-141/08",
+  "invoice_date": "2026-08-30",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37BNJYD8978G1Z8",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36ZMYXE7903Y1ZG",
+  "line_items": [
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 33,
+      "unit_price": 260.0,
+      "amount": 8580
+    },
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 6,
+      "unit_price": 1890.0,
+      "amount": 11340
+    }
+  ],
+  "subtotal": 19920.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 1596.6,
+  "total": 21516.6
+}

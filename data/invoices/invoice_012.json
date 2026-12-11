@@ -1,0 +1,21 @@
+{
+  "invoice_number": "INV/2026-27/0823",
+  "invoice_date": "2026-03-22",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37OEMYC8448M1ZW",
+  "buyer_name": "Vizag Fabrics",
+  "buyer_gstin": "37IFFFW7199E1Z0",
+  "line_items": [
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 33,
+      "unit_price": 180.0,
+      "amount": 5940
+    }
+  ],
+  "subtotal": 5940.0,
+  "cgst": 148.5,
+  "sgst": 148.5,
+  "igst": 0.0,
+  "total": 6237.0
+}

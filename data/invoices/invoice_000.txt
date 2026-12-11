@@ -1,0 +1,17 @@
+DECCAN OFFICE SUPPLIES
+GSTIN: 36BNALB0481H1Z3
+TAX INVOICE
+
+Invoice No: GT-174/05        Date: 10/05/2026
+
+Bill To: Eluru Hardware Mart
+GSTIN: 37PKZBW2113V1ZB
+
+Description                           Qty      Rate  GST%        Amount
+Basmati rice 25kg bag                  38   1890.00     5     71,820.00
+
+Taxable Value: 71,820.00
+IGST: 3,591.00
+Grand Total: Rs. 75,411.00
+
+Thank you for your business

@@ -1,0 +1,39 @@
+{
+  "invoice_number": "GT-579/09",
+  "invoice_date": "2025-09-12",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37QAPRY3954E1Z2",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36FKDCR3759J1ZR",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 27,
+      "unit_price": 1650.0,
+      "amount": 44550
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 5,
+      "unit_price": 65.0,
+      "amount": 325
+    },
+    {
+      "description": "LED tube light 20W",
+      "quantity": 12,
+      "unit_price": 310.0,
+      "amount": 3720
+    },
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 24,
+      "unit_price": 42.0,
+      "amount": 1008
+    }
+  ],
+  "subtotal": 49603.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 8644.86,
+  "total": 58247.86
+}

@@ -1,0 +1,39 @@
+{
+  "invoice_number": "8021",
+  "invoice_date": "2026-02-11",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37GEXTU2189E1ZH",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37ZUOUM5543Z1ZE",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 19,
+      "unit_price": 4200.0,
+      "amount": 79800
+    },
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 1,
+      "unit_price": 42.0,
+      "amount": 42
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 21,
+      "unit_price": 38.0,
+      "amount": 798
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 17,
+      "unit_price": 65.0,
+      "amount": 1105
+    }
+  ],
+  "subtotal": 81745.0,
+  "cgst": 7331.85,
+  "sgst": 7331.85,
+  "igst": 0.0,
+  "total": 96408.7
+}

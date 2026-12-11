@@ -1,0 +1,33 @@
+{
+  "invoice_number": "1851",
+  "invoice_date": "2025-05-08",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33UXVWB5992N1Z0",
+  "buyer_name": "Chennai Garments Co",
+  "buyer_gstin": "33JNBLN0197O1Z2",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 22,
+      "unit_price": 4200.0,
+      "amount": 92400
+    },
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 28,
+      "unit_price": 42.0,
+      "amount": 1176
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 37,
+      "unit_price": 38.0,
+      "amount": 1406
+    }
+  ],
+  "subtotal": 94982.0,
+  "cgst": 8470.92,
+  "sgst": 8470.92,
+  "igst": 0.0,
+  "total": 111923.84
+}

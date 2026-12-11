@@ -1,0 +1,39 @@
+{
+  "invoice_number": "INV/2026-27/0277",
+  "invoice_date": "2026-04-21",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33HGKLY8800W1ZU",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37ZMBYY5447H1Z9",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 33,
+      "unit_price": 1650.0,
+      "amount": 54450
+    },
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 34,
+      "unit_price": 1890.0,
+      "amount": 64260
+    },
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 14,
+      "unit_price": 260.0,
+      "amount": 3640
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 6,
+      "unit_price": 65.0,
+      "amount": 390
+    }
+  ],
+  "subtotal": 122740.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 13521.0,
+  "total": 136261.0
+}

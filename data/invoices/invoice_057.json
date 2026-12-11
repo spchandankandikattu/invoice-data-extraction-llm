@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV/2026-27/0257",
+  "invoice_date": "2026-02-14",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37MGLJC1245Y1ZH",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36CDWOF2643A1ZO",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 39,
+      "unit_price": 1650.0,
+      "amount": 64350
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 37,
+      "unit_price": 180.0,
+      "amount": 6660
+    }
+  ],
+  "subtotal": 71010.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 11916.0,
+  "total": 82926.0
+}

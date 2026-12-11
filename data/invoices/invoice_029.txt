@@ -1,0 +1,18 @@
+SRI LAKSHMI TEXTILES
+GSTIN: 37BNJYD8978G1Z8
+TAX INVOICE
+
+lnvoice No:  GT-141/08        Date: 30/08/2026
+
+Bill To: Hyderabad Hotels Pvt Ltd
+GSTIN: 36ZMYXE7903Y1ZG
+
+Description                           Qty      Rate  GST%        Amount
+A4 paper ream 75gsm                    33    260.00    12      8,580.00
+Basmati rice 25kg bag                   6   1890.00     5     11,340.00
+
+Taxable Value: 19,920.00
+IGST:  1,596.60
+Grand Total: Rs. 21,516.60
+
+Thank you for your business

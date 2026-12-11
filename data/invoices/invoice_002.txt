@@ -1,0 +1,19 @@
+SRI LAKSHMI TEXTILES
+GSTIN: 37SBTIP6478L1Z1
+TAX INVOICE
+
+Invoice No: GT-448/11        Date: 08/11/2026
+
+Bill To: Chennai Garments Co
+GSTIN: 33YJPMF2739P1Z5
+
+Description                           Qty      Rate  GST%        Amount
+Packing tape 2 inch                     6     65.00    18        390.00
+Polyester thread spool                 18     38.00    12        684.00
+Cotton fabric (per metre)              31    180.00     5      5,580.00
+
+Taxable Value: 6,654.00
+IGST: 431.28
+Grand Total: Rs. 7,085.28
+
+Thank you for your business

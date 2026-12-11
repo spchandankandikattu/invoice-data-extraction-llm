@@ -1,0 +1,20 @@
+COROMANDEL ELECTRICALS
+GSTIN: 33HGKLY8800W1ZU
+TAX INVOICE
+
+Invoice No: INV/2026-27/0277        Date: 21/04/2026
+
+Bill To: Eluru Hardware Mart
+GSTIN: 37ZMBYY5447H1Z9
+
+Description                           Qty      Rate  GST%        Amount
+Copper wire 1.5 sq mm (90m)            33   1650.00    18     54,450.00
+Basmati rice 25kg bag                  34   1890.00     5     64,260.00
+A4 paper ream 75gsm                    14    260.00    12      3,640.00
+Packing tape 2 inch                     6     65.00    18        390.00
+
+Taxable Value: 122,740.00
+IGST: 13,521.00
+Grand Total: Rs. 136,261.00
+
+Thank you for your business

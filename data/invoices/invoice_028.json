@@ -1,0 +1,39 @@
+{
+  "invoice_number": "INV/2025-26/0636",
+  "invoice_date": "2025-11-14",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37DGSXB5708D1ZO",
+  "buyer_name": "Nashik Distributors",
+  "buyer_gstin": "27POQHK5464O1ZB",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 34,
+      "unit_price": 310.0,
+      "amount": 10540
+    },
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 11,
+      "unit_price": 42.0,
+      "amount": 462
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 25,
+      "unit_price": 180.0,
+      "amount": 4500
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 23,
+      "unit_price": 65.0,
+      "amount": 1495
+    }
+  ],
+  "subtotal": 16997.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 1814.34,
+  "total": 18811.34
+}

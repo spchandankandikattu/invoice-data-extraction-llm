@@ -1,0 +1,10 @@
+From: Godavari Traders (GSTIN 37QTVDN5888S1ZE)
+To:  Nashik Distributors | GSTIN 27CBQYJ4005H1ZV
+Bill # 6343 dated 04 May 2026
+------------------------------------------------------------
+1. Copper wire 1.5 sq mm (90m) - 3 x 1650.00 = 4,950.00  (GST 18%)
+2. LED tube light 20W - 33 x 310.00 = 10,230.00  (GST 12%)
+------------------------------------------------------------
+Sub TOTAL ........ 15,180.00
+Integrated GST ... 2,118.60
+AMOUNT PAYABLE ... INR 17,298.60

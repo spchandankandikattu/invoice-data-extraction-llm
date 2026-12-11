@@ -1,0 +1,21 @@
+{
+  "invoice_number": "INV/2025-26/0628",
+  "invoice_date": "2025-11-19",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37CJFPP2641Z1ZF",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36SLBDR2890R1ZM",
+  "line_items": [
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 20,
+      "unit_price": 1890.0,
+      "amount": 37800
+    }
+  ],
+  "subtotal": 37800.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 1890.0,
+  "total": 39690.0
+}

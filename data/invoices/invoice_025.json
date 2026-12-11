@@ -1,0 +1,33 @@
+{
+  "invoice_number": "2985",
+  "invoice_date": "2026-10-04",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37LEGHX1022Q1ZE",
+  "buyer_name": "Nashik Distributors",
+  "buyer_gstin": "27QCMAA8243J1ZE",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 17,
+      "unit_price": 1650.0,
+      "amount": 28050
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 17,
+      "unit_price": 38.0,
+      "amount": 646
+    },
+    {
+      "description": "LED tube light 20W",
+      "quantity": 13,
+      "unit_price": 310.0,
+      "amount": 4030
+    }
+  ],
+  "subtotal": 32726.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 5610.12,
+  "total": 38336.12
+}

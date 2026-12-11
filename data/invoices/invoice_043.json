@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV/2025-26/0191",
+  "invoice_date": "2025-11-26",
+  "seller_name": "Coromandel Electricals",
+  "seller_gstin": "33ZCXOQ2420O1Z7",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37OGGDM0414P1ZA",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 40,
+      "unit_price": 4200.0,
+      "amount": 168000
+    },
+    {
+      "description": "LED tube light 20W",
+      "quantity": 39,
+      "unit_price": 310.0,
+      "amount": 12090
+    }
+  ],
+  "subtotal": 180090.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 31690.8,
+  "total": 211780.8
+}

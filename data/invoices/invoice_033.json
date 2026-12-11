@@ -1,0 +1,21 @@
+{
+  "invoice_number": "INV/2026-27/0083",
+  "invoice_date": "2026-07-21",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27QDXYY2066V1ZX",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36ZHYXC5198G1ZA",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 15,
+      "unit_price": 1650.0,
+      "amount": 24750
+    }
+  ],
+  "subtotal": 24750.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 4455.0,
+  "total": 29205.0
+}

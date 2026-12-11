@@ -1,0 +1,21 @@
+{
+  "invoice_number": "7631",
+  "invoice_date": "2026-05-26",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27UBFBP3390X1ZK",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36YHSPU9081W1ZT",
+  "line_items": [
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 5,
+      "unit_price": 65.0,
+      "amount": 325
+    }
+  ],
+  "subtotal": 325.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 58.5,
+  "total": 383.5
+}

@@ -1,0 +1,10 @@
+From: Sri Lakshmi Textiles (GSTIN 37CCTFI4022W1ZN)
+To: Eluru Hardware Mart | GSTIN 37XUPMH7705D1ZM
+Bill # INV/2025-26/0209 dated 28 Oct 2025
+------------------------------------------------------------
+1. Copper wire 1.5 sq mm (90m) - 31 x 1650.00 = 51,150.00  (GST 18%)
+------------------------------------------------------------
+Sub Total ........ 51,150.00
+Central GST ...... 4,603.50
+State GST ........ 4,603.50
+AMOUNT PAYABLE ... INR 60,357.00

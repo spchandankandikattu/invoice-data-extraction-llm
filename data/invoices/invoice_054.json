@@ -1,0 +1,21 @@
+{
+  "invoice_number": "GT-326/04",
+  "invoice_date": "2026-04-10",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27ODWGK1283F1ZG",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36MIXCZ0862P1ZI",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 29,
+      "unit_price": 310.0,
+      "amount": 8990
+    }
+  ],
+  "subtotal": 8990.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 1078.8,
+  "total": 10068.8
+}

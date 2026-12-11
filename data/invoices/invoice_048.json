@@ -1,0 +1,33 @@
+{
+  "invoice_number": "2305",
+  "invoice_date": "2025-04-16",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37YSMEZ1918P1ZO",
+  "buyer_name": "Twin City Retail LLP",
+  "buyer_gstin": "36ULHTI2668T1ZL",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 4,
+      "unit_price": 310.0,
+      "amount": 1240
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 21,
+      "unit_price": 65.0,
+      "amount": 1365
+    },
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 24,
+      "unit_price": 1650.0,
+      "amount": 39600
+    }
+  ],
+  "subtotal": 42205.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 7522.5,
+  "total": 49727.5
+}

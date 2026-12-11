@@ -1,0 +1,39 @@
+{
+  "invoice_number": "GT-373/07",
+  "invoice_date": "2026-07-25",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37GHMLQ6398B1Z5",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37VXUDV6009U1ZI",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 31,
+      "unit_price": 1650.0,
+      "amount": 51150
+    },
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 1,
+      "unit_price": 4200.0,
+      "amount": 4200
+    },
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 18,
+      "unit_price": 1890.0,
+      "amount": 34020
+    },
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 23,
+      "unit_price": 260.0,
+      "amount": 5980
+    }
+  ],
+  "subtotal": 95350.0,
+  "cgst": 6190.8,
+  "sgst": 6190.8,
+  "igst": 0.0,
+  "total": 107731.6
+}

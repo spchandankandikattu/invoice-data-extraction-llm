@@ -1,0 +1,15 @@
+COROMANDEL ELECTRICALS
+GSTIN: 33UXVWB5992N1Z0
+TAX INVOICE
+lnvoice No:  1851        Date: 08/05/2025
+Bill To: Chennai Garments Co
+GSTIN: 33JNBLN0197O1Z2
+Description                           Qty      Rate  GST%        Amount
+Office chair - mesh back               22   4200.00    18     92,400.00
+Corrugated box 18x12x12                28     42.00    12      1,176.00
+Polyester thread spool                 37     38.00    12      1,406.00
+Taxable Value:  94,982.00
+CGST: 8,470.92
+SGST: 8,470.92
+Grand TOTAL: Rs. 111,923.84
+Thank you for your business

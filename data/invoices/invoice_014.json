@@ -1,0 +1,27 @@
+{
+  "invoice_number": "6343",
+  "invoice_date": "2026-05-04",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37QTVDN5888S1ZE",
+  "buyer_name": "Nashik Distributors",
+  "buyer_gstin": "27CBQYJ4005H1ZV",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 3,
+      "unit_price": 1650.0,
+      "amount": 4950
+    },
+    {
+      "description": "LED tube light 20W",
+      "quantity": 33,
+      "unit_price": 310.0,
+      "amount": 10230
+    }
+  ],
+  "subtotal": 15180.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 2118.6,
+  "total": 17298.6
+}

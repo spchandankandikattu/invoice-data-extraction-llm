@@ -1,0 +1,33 @@
+{
+  "invoice_number": "2384",
+  "invoice_date": "2025-09-15",
+  "seller_name": "Deccan Office Supplies",
+  "seller_gstin": "36GAJIZ3082F1Z0",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36ICHRG7081S1Z2",
+  "line_items": [
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 30,
+      "unit_price": 42.0,
+      "amount": 1260
+    },
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 12,
+      "unit_price": 1650.0,
+      "amount": 19800
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 11,
+      "unit_price": 180.0,
+      "amount": 1980
+    }
+  ],
+  "subtotal": 23040.0,
+  "cgst": 1907.1,
+  "sgst": 1907.1,
+  "igst": 0.0,
+  "total": 26854.2
+}

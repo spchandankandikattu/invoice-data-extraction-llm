@@ -1,0 +1,17 @@
+PUNE PACKAGING PVT LTD
+GSTIN: 27ZIVGF7294F1ZE
+TAX INVOICE
+
+Invoice No: GT-856/04        Date: 07/04/2025
+
+Bill To: Eluru Hardware Mart
+GSTIN: 37MXBPX0054W1Z3
+
+Description                           Qty      Rate  GST%        Amount
+Corrugated box 18x12x12                32     42.00    12      1,344.00
+
+Taxable Value: 1,344.00
+IGST: 161.28
+Grand Total: Rs. 1,505.28
+
+Thank you for your business

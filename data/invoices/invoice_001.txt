@@ -1,0 +1,18 @@
+KRISHNA AGRO FOODS
+GSTIN: 37RLIPL2762S1ZJ
+TAX INVOICE
+
+Invoice No: INV/2026-27/0100        Date: 17/04/2026
+
+Bill To: Eluru Hardware Mart
+GSTIN: 37NWSHZ1471P1ZQ
+
+Description                           Qty      Rate  GST%        Amount
+Corrugated box 18x12x12                32     42.00    12      1,344.00
+
+Taxable Value: 1,344.00
+CGST: 80.64
+SGST: 80.64
+Grand Total: Rs. 1,505.28
+
+Thank you for your business

@@ -1,0 +1,39 @@
+{
+  "invoice_number": "INV/2025-26/0401",
+  "invoice_date": "2025-10-19",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37UDBDU3597F1Z9",
+  "buyer_name": "Vizag Fabrics",
+  "buyer_gstin": "37JEEBJ7783B1ZU",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 26,
+      "unit_price": 310.0,
+      "amount": 8060
+    },
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 37,
+      "unit_price": 4200.0,
+      "amount": 155400
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 24,
+      "unit_price": 180.0,
+      "amount": 4320
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 30,
+      "unit_price": 65.0,
+      "amount": 1950
+    }
+  ],
+  "subtotal": 169730.0,
+  "cgst": 14753.1,
+  "sgst": 14753.1,
+  "igst": 0.0,
+  "total": 199236.2
+}

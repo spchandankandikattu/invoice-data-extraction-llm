@@ -1,0 +1,13 @@
+From: Krishna Agro Foods (GSTIN 37GHMLQ6398B1Z5)
+To: Eluru Hardware Mart | GSTIN 37VXUDV6009U1ZI
+Bill # GT-373/07 dated 25 Jul 2026
+------------------------------------------------------------
+1. Copper wire 1.5 sq mm (90m) - 31 x 1650.00 = 51,150.00  (GST 18%)
+2. Office chair - mesh back - 1 x 4200.00 = 4,200.00  (GST 18%)
+3. Basmati rice 25kg bag - 18 x 1890.00 = 34,020.00  (GST 5%)
+4. A4 paper ream 75gsm - 23 x 260.00 = 5,980.00  (GST 12%)
+------------------------------------------------------------
+Sub Total ........ 95,350.00
+Central GST ...... 6,190.80
+State GST ........ 6,190.80
+AMOUNT PAYABLE ... INR 107,731.60

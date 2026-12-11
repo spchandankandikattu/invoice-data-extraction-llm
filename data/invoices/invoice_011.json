@@ -1,0 +1,27 @@
+{
+  "invoice_number": "GT-918/07",
+  "invoice_date": "2025-07-01",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37QUCWB8435I1Z8",
+  "buyer_name": "Vizag Fabrics",
+  "buyer_gstin": "37BSYZG1965G1ZI",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 18,
+      "unit_price": 4200.0,
+      "amount": 75600
+    },
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 2,
+      "unit_price": 260.0,
+      "amount": 520
+    }
+  ],
+  "subtotal": 76120.0,
+  "cgst": 6835.2,
+  "sgst": 6835.2,
+  "igst": 0.0,
+  "total": 89790.4
+}

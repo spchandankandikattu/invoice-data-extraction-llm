@@ -1,0 +1,17 @@
+PUNE PACKAGING PVT LTD
+GSTIN: 27OWJYZ0328K1ZO
+TAX INVOICE
+
+Invoice No: 4048        Date: 29/12/2025
+
+Bill To: Eluru Hardware Mart
+GSTIN: 37OXHCT4081H1Z5
+
+Description                           Qty      Rate  GST%        Amount
+LED tube light 20W                     24    310.00    12      7,440.00
+
+Taxable Value: 7,440.00
+IGST: 892.80
+Grand Total: Rs. 8,332.80
+
+Thank you for your business

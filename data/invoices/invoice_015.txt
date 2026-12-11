@@ -1,0 +1,10 @@
+From: Coromandel Electricals (GSTIN 33VBXHB6153U1ZJ)
+To: Twin City Retail LLP | GSTIN 36QDMMZ0247J1ZT
+Bill # 2219 dated 30 Jul 2026
+------------------------------------------------------------
+1. Corrugated box 18x12x12 - 30 x 42.00 = 1,260.00  (GST 12%)
+2. Polyester thread spool - 32 x 38.00 = 1,216.00  (GST 12%)
+------------------------------------------------------------
+Sub Total ........ 2,476.00
+Integrated GST ... 297.12
+AMOUNT PAYABLE ... INR 2,773.12

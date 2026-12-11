@@ -1,0 +1,27 @@
+{
+  "invoice_number": "9572",
+  "invoice_date": "2025-12-10",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27KIRLF3179U1ZN",
+  "buyer_name": "Chennai Garments Co",
+  "buyer_gstin": "33DWZFY3498F1ZR",
+  "line_items": [
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 27,
+      "unit_price": 65.0,
+      "amount": 1755
+    },
+    {
+      "description": "LED tube light 20W",
+      "quantity": 8,
+      "unit_price": 310.0,
+      "amount": 2480
+    }
+  ],
+  "subtotal": 4235.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 613.5,
+  "total": 4848.5
+}

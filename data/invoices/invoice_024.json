@@ -1,0 +1,33 @@
+{
+  "invoice_number": "INV/2025-26/0951",
+  "invoice_date": "2025-08-14",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27UPNKE4645F1ZR",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36WZGCC4742N1ZT",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 21,
+      "unit_price": 310.0,
+      "amount": 6510
+    },
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 30,
+      "unit_price": 42.0,
+      "amount": 1260
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 24,
+      "unit_price": 38.0,
+      "amount": 912
+    }
+  ],
+  "subtotal": 8682.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 1041.84,
+  "total": 9723.84
+}

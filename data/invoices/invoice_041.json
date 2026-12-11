@@ -1,0 +1,39 @@
+{
+  "invoice_number": "1927",
+  "invoice_date": "2026-03-31",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37GFTYN2832E1Z4",
+  "buyer_name": "Nashik Distributors",
+  "buyer_gstin": "27VQMOF9368N1ZT",
+  "line_items": [
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 27,
+      "unit_price": 4200.0,
+      "amount": 113400
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 27,
+      "unit_price": 180.0,
+      "amount": 4860
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 23,
+      "unit_price": 65.0,
+      "amount": 1495
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 38,
+      "unit_price": 38.0,
+      "amount": 1444
+    }
+  ],
+  "subtotal": 121199.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 21097.38,
+  "total": 142296.38
+}

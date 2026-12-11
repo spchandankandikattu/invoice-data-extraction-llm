@@ -1,0 +1,10 @@
+From: Godavari Traders (GSTIN 37NEIEZ7191M1Z9)
+To: Chennai Garments Co | GSTIN 33ZUTLF6123B1Z0
+Bill # GT-872/10 dated 14 Oct 2025
+------------------------------------------------------------
+1. LED tube light 20W - 21 x 310.00 = 6,510.00  (GST 12%)
+2. Corrugated box 18x12x12 - 39 x 42.00 = 1,638.00  (GST 12%)
+------------------------------------------------------------
+Sub Total ........ 8,148.00
+Integrated GST ... 977.76
+AMOUNT PAYABLE ... INR 9,125.76

@@ -1,0 +1,21 @@
+{
+  "invoice_number": "INV/2025-26/0209",
+  "invoice_date": "2025-10-28",
+  "seller_name": "Sri Lakshmi Textiles",
+  "seller_gstin": "37CCTFI4022W1ZN",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37XUPMH7705D1ZM",
+  "line_items": [
+    {
+      "description": "Copper wire 1.5 sq mm (90m)",
+      "quantity": 31,
+      "unit_price": 1650.0,
+      "amount": 51150
+    }
+  ],
+  "subtotal": 51150.0,
+  "cgst": 4603.5,
+  "sgst": 4603.5,
+  "igst": 0.0,
+  "total": 60357.0
+}

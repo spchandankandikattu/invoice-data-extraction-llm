@@ -1,0 +1,39 @@
+{
+  "invoice_number": "GT-983/08",
+  "invoice_date": "2026-08-12",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37KLEZZ2023R1Z1",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36VBUSQ9017G1ZJ",
+  "line_items": [
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 37,
+      "unit_price": 260.0,
+      "amount": 9620
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 15,
+      "unit_price": 38.0,
+      "amount": 570
+    },
+    {
+      "description": "LED tube light 20W",
+      "quantity": 6,
+      "unit_price": 310.0,
+      "amount": 1860
+    },
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 33,
+      "unit_price": 4200.0,
+      "amount": 138600
+    }
+  ],
+  "subtotal": 150650.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 26394.0,
+  "total": 177044.0
+}

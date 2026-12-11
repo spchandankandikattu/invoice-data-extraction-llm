@@ -1,0 +1,27 @@
+{
+  "invoice_number": "GT-872/10",
+  "invoice_date": "2025-10-14",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37NEIEZ7191M1Z9",
+  "buyer_name": "Chennai Garments Co",
+  "buyer_gstin": "33ZUTLF6123B1Z0",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 21,
+      "unit_price": 310.0,
+      "amount": 6510
+    },
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 39,
+      "unit_price": 42.0,
+      "amount": 1638
+    }
+  ],
+  "subtotal": 8148.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 977.76,
+  "total": 9125.76
+}

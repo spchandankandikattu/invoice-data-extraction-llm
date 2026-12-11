@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV/2025-26/0082",
+  "invoice_date": "2025-07-25",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37RJJIE0239D1ZZ",
+  "buyer_name": "Vizag Fabrics",
+  "buyer_gstin": "37ZFJVV4043O1ZC",
+  "line_items": [
+    {
+      "description": "Polyester thread spool",
+      "quantity": 3,
+      "unit_price": 38.0,
+      "amount": 114
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 20,
+      "unit_price": 65.0,
+      "amount": 1300
+    }
+  ],
+  "subtotal": 1414.0,
+  "cgst": 123.84,
+  "sgst": 123.84,
+  "igst": 0.0,
+  "total": 1661.68
+}

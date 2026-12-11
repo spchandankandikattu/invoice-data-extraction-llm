@@ -1,0 +1,21 @@
+{
+  "invoice_number": "GT-856/04",
+  "invoice_date": "2025-04-07",
+  "seller_name": "Pune Packaging Pvt Ltd",
+  "seller_gstin": "27ZIVGF7294F1ZE",
+  "buyer_name": "Eluru Hardware Mart",
+  "buyer_gstin": "37MXBPX0054W1Z3",
+  "line_items": [
+    {
+      "description": "Corrugated box 18x12x12",
+      "quantity": 32,
+      "unit_price": 42.0,
+      "amount": 1344
+    }
+  ],
+  "subtotal": 1344.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 161.28,
+  "total": 1505.28
+}

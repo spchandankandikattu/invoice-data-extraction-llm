@@ -1,0 +1,39 @@
+{
+  "invoice_number": "GT-783/06",
+  "invoice_date": "2025-06-24",
+  "seller_name": "Krishna Agro Foods",
+  "seller_gstin": "37JVUOG3434U1Z3",
+  "buyer_name": "Chennai Garments Co",
+  "buyer_gstin": "33MNVUK6406T1Z9",
+  "line_items": [
+    {
+      "description": "LED tube light 20W",
+      "quantity": 3,
+      "unit_price": 310.0,
+      "amount": 930
+    },
+    {
+      "description": "A4 paper ream 75gsm",
+      "quantity": 27,
+      "unit_price": 260.0,
+      "amount": 7020
+    },
+    {
+      "description": "Basmati rice 25kg bag",
+      "quantity": 7,
+      "unit_price": 1890.0,
+      "amount": 13230
+    },
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 1,
+      "unit_price": 65.0,
+      "amount": 65
+    }
+  ],
+  "subtotal": 21245.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 1627.2,
+  "total": 22872.2
+}

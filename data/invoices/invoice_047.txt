@@ -1,0 +1,17 @@
+COROMANDEL ELECTRICALS
+GSTIN: 33ARZWF1425O1ZB
+TAX INVOICE
+
+Invoice No: INV/2025-26/0660        Date: 24/06/2025
+
+Bill To: Twin City Retail LLP
+GSTIN: 36XJTSD7254V1ZG
+
+Description                           Qty      Rate  GST%        Amount
+Office chair - mesh back                1   4200.00    18      4,200.00
+
+Taxable Value: 4,200.00
+IGST: 756.00
+Grand Total: Rs. 4,956.00
+
+Thank you for your business

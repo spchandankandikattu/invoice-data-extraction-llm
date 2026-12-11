@@ -1,0 +1,39 @@
+{
+  "invoice_number": "GT-488/03",
+  "invoice_date": "2026-03-03",
+  "seller_name": "Godavari Traders",
+  "seller_gstin": "37UKPOE0161E1Z1",
+  "buyer_name": "Hyderabad Hotels Pvt Ltd",
+  "buyer_gstin": "36ADQBB0871R1Z4",
+  "line_items": [
+    {
+      "description": "Packing tape 2 inch",
+      "quantity": 28,
+      "unit_price": 65.0,
+      "amount": 1820
+    },
+    {
+      "description": "Cotton fabric (per metre)",
+      "quantity": 15,
+      "unit_price": 180.0,
+      "amount": 2700
+    },
+    {
+      "description": "Office chair - mesh back",
+      "quantity": 37,
+      "unit_price": 4200.0,
+      "amount": 155400
+    },
+    {
+      "description": "Polyester thread spool",
+      "quantity": 20,
+      "unit_price": 38.0,
+      "amount": 760
+    }
+  ],
+  "subtotal": 160680.0,
+  "cgst": 0.0,
+  "sgst": 0.0,
+  "igst": 28525.8,
+  "total": 189205.8
+}
